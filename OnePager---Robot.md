@@ -7,4 +7,4 @@ Die vorhandenen Sensoren wurden bereitgestellt und die noch nicht vorhanden müs
 
 Es muss zudem festgelegt werden, ob ein USS oder Lidar Sensor verwendet wird. Zum testen werden 2 Lidar Sensoren bestellt. Die Vor und Nachteile wurden zwar abgewägt, jedoch legte man sich noch nicht fest. Spätestens nach den Tests, muss eine Entscheidung fallen. 
 
-![](LidarvsUs.pdf)
+![Picture](![](LidarvsUs.pdf))
