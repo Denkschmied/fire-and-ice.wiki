@@ -9,13 +9,14 @@
 * by tag (QR-Code, OCR…) (new, we get the ID)
 
 # Application(s) of Camera - Ideas of Implementation
-## Fall 1) Bei Entdeckung von POI: Meldung an den „Schwarm“. (Ich bin an Pos x und sehe in Winkel
-y den POI)
-## Fall 2): Nahbereich: Abstandsmesser sehen das „Objekt“ auch in der Nähe. => Erfordert ähnliche
+## Fall 1) Bei Entdeckung von POI
+Meldung an den „Schwarm“. (Ich bin an Pos x und sehe in Winkel y den POI)
+## Fall 2): Nahbereich
+Abstandsmesser sehen das „Objekt“ auch in der Nähe. => Erfordert ähnliche
 Erfassungsbereiche.
 * Team Ice: Wenn Baum im Nah-Bereich, Umfahrungsroutine starten
 * Team Fire: Wenn Wand im Nah-Bereich, Mapping abgestimmt mit dem Schwarm
-## Fall 3)
+## Fall 3) Robotererkennung
 * Über die Farbe kann auch ohne Fall 2) sichergestellt werden, dass Roboter nicht „gemappt“
 werden oder als Bäume verstanden werden. Nachbar-Roboter IDs können nur ungefähr via
 zentraler Karte ermittelt werden.
