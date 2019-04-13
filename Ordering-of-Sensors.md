@@ -1,5 +1,3 @@
-**Ordering of Sensors**
-
 **Drehzahlsensor:**
 **Dual Drehzahlsensor Counting Modul für Odometrie Drehzahlmessung Arduino Raspberry PI**
 Preis: 4,90€/Stück
