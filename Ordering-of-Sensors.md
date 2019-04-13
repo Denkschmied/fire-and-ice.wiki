@@ -21,8 +21,6 @@ Preis: 15,20€/Stück
 Link: https://www.reichelt.de/raspberry-pi-zero-kamera-fuer-raspberry-pi-zero-5mp-noir-rpiz-cam-5mp-ir-p242756.html?PROVID=2788&gclid=EAIaIQobChMIuqKN_tjN4QIVROd3Ch0exQO2EAYYBCABEgJO6vD_BwE&&r=1 
 
 
-
-
 LIDAR Sensor:
 Benewake TFMINI Micro LIDAR Modul I2C (12 m)
 Preis: 40,71€/Stück
