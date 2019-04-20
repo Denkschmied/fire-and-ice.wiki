@@ -6,3 +6,5 @@ Connecting Raspberry with Matlab can be done as follows:
 2. Set password for User "pi" on Raspberry. System will ask during installation of Raspian Stretch for password setup.
 3. Enable SSH on Raspberry Pi: [https://www.raspberrypi.org/documentation/remote-access/ssh/](https://www.raspberrypi.org/documentation/remote-access/ssh/)
 4. Connect Raspberry Pi to local Wlan: [https://www.raspberrypi.org/documentation/configuration/wireless/desktop.md](https://www.raspberrypi.org/documentation/configuration/wireless/desktop.md)
+5.
+6. Install matlab-rpi "sudo apt-get install matlab-rpi" 
