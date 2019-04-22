@@ -1,5 +1,5 @@
 # Configuration of your Raspberry Pi 
-This section provides the instructions for preparing your Raspberry Pi to be connected with Matlab & Simulink. Follow the procedure and you will be able to successfully connect your Raspberry Pi with a PC via wlan. The setup routine has been tested and validated.
+This section provides the instructions for preparing your Raspberry Pi to be connected with Matlab & Simulink. Follow the procedure and you will be able to successfully connect your Raspberry Pi with a PC via wlan. The setup routine has been tested with Matlab R2019a (9.6.0.1072779).
 
 Connecting Raspberry with Matlab can be done as follows:
 1. Install Raspian Stretch with desktop and recommended software from: [https://www.raspberrypi.org/downloads/raspbian/](https://www.raspberrypi.org/downloads/raspbian/)
