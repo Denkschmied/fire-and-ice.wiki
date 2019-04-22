@@ -8,8 +8,8 @@ Connecting Raspberry with Matlab can be done as follows:
 4. Enable interfaces i.e. I2C, Serial etc. on Raspberry Pi: [https://www.raspberrypi.org/documentation/configuration/raspi-config.md](https://www.raspberrypi.org/documentation/configuration/raspi-config.md)
 5. Connect Raspberry Pi to local wlan: [https://www.raspberrypi.org/documentation/configuration/wireless/desktop.md](https://www.raspberrypi.org/documentation/configuration/wireless/desktop.md)
 6. Open console on Raspberry Pi and type in "ifconfig", you will see the IP adress of the wlan adapter under "wlan0 inet:" the IP adress looks like e.g. 192.168.0.100, write down the IP adress for later use!
-7. Install matlab-rpi type in console "sudo apt-get install matlab-rpi"
-8. Open Matlab on remote PC, update to latest software version of Matlab (recommended)
+7. Install matlab-rpi type in console "sudo apt-get install matlab-rpi".
+8. Open Matlab on remote PC, update to latest software version of Matlab (recommended).
 9. Install "MATLAB Support Package for Raspberry Pi Hardware" via Add-On Explorer: [https://de.mathworks.com/videos/add-on-explorer-106745.html](https://de.mathworks.com/videos/add-on-explorer-106745.html)
 10. You will be asked to setup Raspberry Pi during installation of support package, to setup Raspberry Pi with Matlab follow these steps:
 
