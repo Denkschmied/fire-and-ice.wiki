@@ -1,3 +1,5 @@
+**Überarbeitete Version Ordering of Sensors. Richtige Formatierung kann in der PDF im Task entnommen werden.**
+
 **Drehzahlsensor:**
 AB Elektronik 9406200030 Drehzahlsensor
 Anbieter: Conrad
