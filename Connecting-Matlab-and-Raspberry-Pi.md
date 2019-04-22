@@ -11,9 +11,9 @@ Connecting Raspberry with Matlab can be done as follows:
 7. Install matlab-rpi type in console "sudo apt-get install matlab-rpi".
 8. Open Matlab on remote PC. Update to latest software version of Matlab (recommended).
 9. Install "Simulink Support Package for Raspberry Pi Hardware" via Add-On Explorer: [https://de.mathworks.com/videos/add-on-explorer-106745.html](https://de.mathworks.com/videos/add-on-explorer-106745.html)
-10. You will be asked to setup Raspberry Pi during installation of support package, to setup Raspberry Pi with Matlab & Simulink follow these steps:
+10. To setup Raspberry Pi with Matlab & Simulink follow these steps:
 
-Alternatively Raspberry Pi setup can be triggered by klicking the gear symbol of one of the Raspberry Pi support packages.
+Raspberry Pi hardware setup can be triggered by klicking the gear symbol on one of the Raspberry Pi support packages.
 
 ![https://github.com/Denkschmied/fire-and-ice/blob/master/20190422_PI_Start_Setup.JPG](https://github.com/Denkschmied/fire-and-ice/blob/master/20190422_PI_Start_Setup.JPG)
 
