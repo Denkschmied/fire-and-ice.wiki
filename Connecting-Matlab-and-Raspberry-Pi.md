@@ -19,8 +19,8 @@ Connecting Raspberry with Matlab can be done as follows:
 
 ![https://github.com/Denkschmied/fire-and-ice/blob/master/20190422_PI_Connect.JPG](https://github.com/Denkschmied/fire-and-ice/blob/master/20190422_PI_Connect.JPG)
 
+![https://github.com/Denkschmied/fire-and-ice/blob/master/20190422_PI_Libraries_Selection.JPG](https://github.com/Denkschmied/fire-and-ice/blob/master/20190422_PI_Libraries_Selection.JPG)
 
-
-
+![https://github.com/Denkschmied/fire-and-ice/blob/master/20190422_PI_Install.JPG](https://github.com/Denkschmied/fire-and-ice/blob/master/20190422_PI_Install.JPG)
 
 ![](https://github.com/Denkschmied/fire-and-ice/blob/master/20190418_Matlab_PI_Setup_Code.JPG)
