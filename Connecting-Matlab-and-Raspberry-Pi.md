@@ -23,4 +23,6 @@ Connecting Raspberry with Matlab can be done as follows:
 
 ![https://github.com/Denkschmied/fire-and-ice/blob/master/20190422_PI_Install.JPG](https://github.com/Denkschmied/fire-and-ice/blob/master/20190422_PI_Install.JPG)
 
+11. After setup has been successfully completed an Raspberry Pi object can be created in Matlab.
+
 ![](https://github.com/Denkschmied/fire-and-ice/blob/master/20190418_Matlab_PI_Setup_Code.JPG)
