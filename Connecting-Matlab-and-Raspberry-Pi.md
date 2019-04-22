@@ -13,7 +13,11 @@ Connecting Raspberry with Matlab can be done as follows:
 9. Install "MATLAB Support Package for Raspberry Pi Hardware" via Add-On Explorer: [https://de.mathworks.com/videos/add-on-explorer-106745.html](https://de.mathworks.com/videos/add-on-explorer-106745.html)
 10. You will be asked to setup Raspberry Pi during installation of support package, to setup Raspberry Pi with Matlab follow the following steps:
 
+![https://github.com/Denkschmied/fire-and-ice/blob/master/20190422_PI_Selection.JPG](https://github.com/Denkschmied/fire-and-ice/blob/master/20190422_PI_Selection.JPG)
+
 ![https://github.com/Denkschmied/fire-and-ice/blob/master/20190422_PI_Installtion_Selection.JPG](https://github.com/Denkschmied/fire-and-ice/blob/master/20190422_PI_Installtion_Selection.JPG)
+
+
 
 
 
