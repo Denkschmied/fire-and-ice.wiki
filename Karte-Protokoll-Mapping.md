@@ -12,6 +12,7 @@ x, y , Objekttyp, sicherheit
 * typ: 0: unbekannt, 1: frei, 2: Hindernis, 3: anderer Bot, 5: POI
 * sicherheit: Anzahl der gemeldeten Messungen
 
+
 # Lokale Koordinatensystem
 
 Jeder Bot muss basierend auf das globale Koordinatensystem sein Drehpunkt/Mittelpunkt jederzeit in globalen Koordinaten zurückgeben können. 
@@ -24,7 +25,7 @@ Hierbei ist ein Fehler bei einer 5 m durchmessenden Kreisfahrt um max 10 cm Abwe
 ## Karten und Status-Update
 Jeder Bot sendet alle 1 s eine Liste an den Server:
 
-x, y, bot Status, Objekttyp, Abstand, Winkel,
+Bot-ID, x, y, bot Status, Objekttyp, Abstand, Winkel,
 
 * x,y: Bot-Mittelpunkt in Global-Koordinaten
 * Bot-Status: siehe State Liste
