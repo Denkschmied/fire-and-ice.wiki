@@ -2,11 +2,11 @@
 
 Das globale Koordinatensystem geht in x von -5 m bis + 5 m und in y von 0 bis 10 m in 10 cm Raster
 
-Jedes Feld hat einen Status und eine Wahrscheinlichkeitsdichte für diesen Status.
+Jedes Feld hat einen Status und eine Wahrscheinlichkeitsdichte für diesen Status. Z.B. kann etwas erst ab 3 Messungen als sicher erkanntes Hindernis gelten.
 
 Alle Felder 20 cm um einen Roboter werden als status "frei" markiert, es sei denn es werden andere Messungen gemeldet.
 
-x, y , Objekttyp, sicherheit
+x, y , Objekttyp, Sicherheit
 
 * x, y in cm
 * typ: 0: unbekannt, 1: frei, 2: Hindernis, 3: anderer Bot, 5: POI
@@ -14,7 +14,7 @@ x, y , Objekttyp, sicherheit
 
 ![](https://github.com/Denkschmied/fire-and-ice/blob/master/20190511_MAP_Matlab.PNG)
 
-# Lokale Koordinatensystem
+# Lokales Koordinatensystem
 
 Jeder Bot muss basierend auf das globale Koordinatensystem sein Drehpunkt/Mittelpunkt jederzeit in globalen Koordinaten zurückgeben können. 
 
