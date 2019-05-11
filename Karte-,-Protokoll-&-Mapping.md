@@ -12,6 +12,7 @@ x, y , Objekttyp, sicherheit
 * typ: 0: unbekannt, 1: frei, 2: Hindernis, 3: anderer Bot, 5: POI
 * sicherheit: Anzahl der gemeldeten Messungen
 
+![](https://github.com/Denkschmied/fire-and-ice/blob/master/20190511_MAP_Matlab.PNG)
 
 # Lokale Koordinatensystem
 
