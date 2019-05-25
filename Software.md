@@ -11,3 +11,5 @@ Für fast alle Sensoren gibt es bereits fertige Programme im Internet. Werden di
 https://github.com/Denkschmied/fire-and-ice/blob/master/sonic.py 
 ### Antriebsmodul:
 https://github.com/Denkschmied/fire-and-ice/blob/master/drive.py
+### Kameramodul aus Gruppe 1 von MarsRover Challenge:
+https://github.com/Denkschmied/fire-and-ice/blob/master/cam.py
