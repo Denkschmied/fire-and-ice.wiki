@@ -8,8 +8,3 @@ Kamera | Raspberry Pi Camera Module | Bild à Objekterkennung? | Erfolgreich | O
 Gyro | Adafruit2472 | Orientierung | TBC | Optional
 Infrarot | SEN0206, aushttps://www.dfrobot.com/product-1495.html | Temperatur | TBC | Optional
 
-
-| Name     | Character |
-| ---      | ---       |
-| Backtick | `         |
-| Pipe     | \|        |
