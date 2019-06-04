@@ -15,3 +15,6 @@ https://github.com/Denkschmied/fire-and-ice/blob/master/drive.py
 
 
 * PWM via Matlab: https://de.mathworks.com/help/supportpkg/raspberrypiio/ug/the-raspberry-pi-pwm.html
+
+### Drehzahlsensor (RPM):
+* https://github.com/Denkschmied/fire-and-ice/blob/master/rpm.py
